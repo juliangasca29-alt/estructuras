@@ -1,0 +1,15 @@
+name: EstructurasTimer
+version: '1.0.0'
+main: dev.estructuras.EstructurasPlugin
+api-version: '26.3'
+description: Genera estructuras aleatorias cada cierto tiempo con un menú de ventanas y un temporizador en pantalla.
+commands:
+  estructuras:
+    description: Menú y control del temporizador de estructuras
+    usage: /<command> [menu|iniciar|pausar|reanudar|spawneo|ahora|reiniciar|intervalo|estado]
+    aliases: [est]
+    permission: estructuras.admin
+permissions:
+  estructuras.admin:
+    description: Permite usar el menú y los comandos del plugin
+    default: op

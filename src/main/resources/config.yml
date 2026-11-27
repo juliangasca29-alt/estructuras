@@ -1,0 +1,47 @@
+# Intervalo entre estructuras, en segundos.
+intervalo-segundos: 30
+# true = el spawneo de estructuras está activo.
+spawneo-activo: true
+# false = cualquier estructura en cualquier dimensión.
+# true  = solo estructuras de la dimensión donde está cada jugador.
+modo-dimension: false
+# Teletransportar al jugador sobre la estructura (solo estructuras de superficie del Overworld).
+teletransportar: true
+# Dónde se muestra el temporizador: SIDEBAR (esquina derecha), BOSSBAR (arriba), ACTIONBAR (abajo) o NINGUNO.
+temporizador: SIDEBAR
+# Peso de cada estructura: a mayor número, más probable. 0 = desactivada.
+pesos:
+  village_plains: 1
+  village_desert: 1
+  village_savanna: 1
+  village_snowy: 1
+  village_taiga: 1
+  pillager_outpost: 1
+  desert_pyramid: 1
+  jungle_pyramid: 1
+  igloo: 1
+  swamp_hut: 1
+  shipwreck: 1
+  shipwreck_beached: 1
+  ruined_portal: 1
+  ruined_portal_desert: 1
+  ruined_portal_jungle: 1
+  ruined_portal_swamp: 1
+  ruined_portal_mountain: 1
+  ruined_portal_ocean: 1
+  mansion: 1
+  ancient_city: 1
+  trial_chambers: 1
+  mineshaft: 1
+  mineshaft_mesa: 1
+  stronghold: 1
+  monument: 1
+  buried_treasure: 1
+  trail_ruins: 1
+  ocean_ruin_cold: 1
+  ocean_ruin_warm: 1
+  fortress: 1
+  bastion_remnant: 1
+  ruined_portal_nether: 1
+  nether_fossil: 1
+  end_city: 1
